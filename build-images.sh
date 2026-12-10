@@ -19,9 +19,7 @@ reponame="n8n"
 corepack_version=0.36.0
 
 # renovate: datasource=docker packageName=docker.io/n8nio/n8n
-N8N_VERSION=2.48.4
-
-
+N8N_VERSION=2.50.8
 # Create a new empty container image
 container=$(buildah from scratch)
 
