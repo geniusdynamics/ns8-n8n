@@ -178,3 +178,14 @@ Contributions are welcome! Please ensure all changes:
 - Include appropriate tests
 - Update documentation as needed
 
+
+## Metrics
+
+`imageroot/bin/export-metrics` exports Prometheus metrics through the NS8 node
+exporter (run every 5 minutes, no HTTP port is opened): `n8n_module_info`,
+`n8n_module_configured`, `n8n_containers_running` and
+`n8n_containers_total`.
+
+Metrics are on by default. Disable them per instance with
+`redis-exec HSET module/<module_id>/metrics enabled 0`, re-enable with
+`enabled 1`; `METRICS_ENABLED=0` in the module environment also disables them.
